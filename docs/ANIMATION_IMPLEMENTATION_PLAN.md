@@ -1,0 +1,15 @@
+# Expanded animation implementation plan
+
+Preserve all resting layouts, colors, fonts, spacing and final positions. Keep original assets. Reuse the existing native animation manager and measured cart geometry.
+
+1. Split the existing intro SVG into its rear lettering, portrait, front outline lettering and arrow layers. Retain the same viewBox, coordinates, masks, source image data and paint order; remove unused definitions from each derived layer. Original intro.svg remains unchanged. Give these layers short, staggered transform/opacity entrances once the intro is 25% visible.
+2. Keep the signature as one connected Breathing text run. Wait for the font, then reveal a mask left to right over 2.1 seconds, with a short lead-in. Observe the unmasked parent so the hidden mask cannot prevent the visibility trigger. Remove the effect afterward to restore unrestricted original glyph overhangs.
+3. Gate About Me until the intro has left view and About Me is at least 25% visible. Trigger each sticker at 25% visibility, with 980-1100ms duration and 120ms stagger increments. Use solid cutout placement with a sideways arc and diminishing wobble. Clamp rotated entry/overshoot bounds to the viewport and retain exact original identity endpoints. The notebook remains hidden on mobile.
+4. Keep the project headings and their resting metrics. Use unstyled native buttons for accessible hover, keyboard focus and touch feedback. Transition to dark pink and a 5px upward lift over 300ms; return on hover exit/blur. Touch taps receive a short lift-and-return pulse. Buttons do not navigate to unfinished project pages. Add a light, once-only project-heading entrance.
+5. Keep cart icons initially inside a measured basket quadrilateral. Observe the actual cart at 25% visibility, tip the whole cart from -20 degrees around a wheel-level pivot toward its captured native transform, then release icons during the tip along measured curved flights with stagger/rotation/soft landings. Do not commit coordinates. Recalculate pending/running keyframes on resize while preserving clocks; completed effects remain untouched.
+6. Fade/lift contact artwork and links very slightly when 25% of the footer is visible. Preserve desktop/mobile SVG selection and link functionality.
+7. Reduced motion skips all entrances and handwriting movement. Project feedback remains accessible with instantaneous color and no movement. No CSS hides artwork without JavaScript. Cleanup temporary effects and observers after completion.
+
+Verification: production build and focused Node tests, intro-layer raster comparison, desktop/mobile trigger checks, quick section navigation and re-entry, mid-flight resize, final position/overflow checks, button focus/hover/touch feedback, reduced-motion branch checks and the existing repository-subpath resource audit. No publishing.
+
+Startup refinement: use a short-lived JavaScript-only visibility guard while initial frames are prepared, with load/module-error/static fallbacks. Contact content also settles immediately if a keyboard user focuses a link.

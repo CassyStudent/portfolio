@@ -1,0 +1,56 @@
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.cache/
+*.log
+npm-debug.log*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
+.npmrc
+
+# Editor / OS state
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+
+# Supplied personal-use font: local development only, not redistributed
+*.ttf
+*.otf
+*.woff
+*.woff2
+!src/assets/fonts/source-sans-3.ttf
+!src/assets/fonts/source-sans-3.woff2
+/Breathing Personal Use Only - Preview.png
+/Important Information About This Font !! Please Read Me !!.pdf
+
+# Original full-page design reference, not a production asset
+/Screenshot of the pages/What's in my skill cart and contact me 3.png
+
+# Original design exports and separate app source are local reference material
+/AboutMe page/
+/contact me page/
+/Intro page/
+/My skill cart page/
+/Polka dot lines/
+/Project page/
+/Screenshot of the pages/
+/Adi_Atelier-Frontend-develop/
+!src/assets/fonts/hurricane.ttf

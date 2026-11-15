@@ -1,0 +1,25 @@
+/* Independent viewport overlay: no page geometry or interaction changes. */
+.sparkle-trail {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  pointer-events: none;
+  user-select: none;
+  contain: strict;
+}
+@media (prefers-reduced-motion: reduce), (hover: none), (pointer: coarse) {
+  .sparkle-trail { display: none; }
+}
+
+/* Cream paper and pink edging echo the scrapbook palette.
+   Static native cursors preserve precise hotspots and normal interactions. */
+@media (hover: hover) and (pointer: fine) {
+  html {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M4 3L4 23L9 18L13 27L17 25L13 16L21 16Z' fill='%23F8CDDA' stroke='%23FBF4EE' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M3 2L3 22L8 17L12 26L16 24L12 15L20 15Z' fill='%23FBF4EE' stroke='%23D95F8F' stroke-width='1.7' stroke-linejoin='round'/%3E%3C/svg%3E") 3 2, auto;
+  }
+  a, button, [role='button'], input[type='button'], input[type='submit'] {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M12 17V5C12 1 17 1 17 5V13C17 10 21 10 21 14C21 11 25 12 25 16C25 13 29 14 29 18V22C29 26 26 28 26 30H14C14 27 9 24 6 20C3 16 7 13 10 16L12 18Z' fill='%23FBF4EE' stroke='%23FBF4EE' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M12 17V5C12 1 17 1 17 5V13C17 10 21 10 21 14C21 11 25 12 25 16C25 13 29 14 29 18V22C29 26 26 28 26 30H14C14 27 9 24 6 20C3 16 7 13 10 16L12 18Z' fill='%23F8CDDA' stroke='%23D95F8F' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 14 3, pointer;
+  }
+}

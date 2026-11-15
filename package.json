@@ -1,0 +1,22 @@
+{
+  "name": "cassy-laurent-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cassy Laurent’s responsive personal portfolio",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "postbuild": "node scripts/check-build.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "node scripts/check-project.mjs",
+    "prebuild": "npm run check",
+    "test": "node --test scripts/animation-geometry.test.mjs scripts/contact-typing.test.mjs scripts/sparkle-trail.test.mjs scripts/page-experience.test.mjs scripts/opening-handoff.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "vite": "^8.3.5"
+  }
+}

@@ -1,0 +1,24 @@
+.opening-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: grid;
+  place-items: center;
+  background: var(--white);
+  pointer-events: auto;
+}
+.opening-greeting {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(440px, calc(100% - 40px));
+  text-align: center;
+}
+.opening-logo { width: min(300px, 65vw, 46dvh); height: auto; object-fit: contain; }
+.opening-name { color: var(--dark-pink); font-size: clamp(28px, 5vw, 42px); font-weight: 400; line-height: 1.7; }
+.opening-twinkle { position: absolute; width: 19px; height: 25px; background: var(--dark-pink); pointer-events: none; clip-path: polygon(50% 0, 62% 37%, 100% 50%, 62% 63%, 50% 100%, 38% 63%, 0 50%, 38% 37%); }
+.opening-twinkle-one { top: 15%; left: 13%; }
+.opening-twinkle-two { top: 36%; right: 12%; width: 13px; height: 18px; }
+.opening-twinkle-three { top: 65%; left: 17%; width: 12px; height: 16px; }
+@media (prefers-reduced-motion: reduce) { .opening-screen { display: none; } }

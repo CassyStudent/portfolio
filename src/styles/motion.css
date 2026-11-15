@@ -1,0 +1,38 @@
+/* Same SVG canvas and paint order as the original single intro export. */
+.intro-art { aspect-ratio: 1462 / 870; }
+.intro-layer { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* A real button makes the requested feedback keyboard/touch accessible.
+   Project destinations are still deferred; no placeholder navigation is added. */
+.project-title {
+  appearance: none;
+  display: block;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-align: left;
+  text-decoration: none;
+  transition: color 300ms ease-out, transform 300ms ease-out;
+}
+.project-title:focus-visible, .project-title:active {
+  color: var(--dark-pink);
+  transform: translateY(-5px);
+}
+.project-title:focus-visible { outline: 2px solid var(--dark-pink); outline-offset: 5px; }
+@media (hover: hover) and (pointer: fine) {
+  .project-title:hover { color: var(--dark-pink); transform: translateY(-5px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-title { transition: none; }
+  .project-title:hover, .project-title:focus-visible, .project-title:active { transform: none; }
+}
+
+.signature-space { visibility: hidden; }
+.signature-typing { position: absolute; inset: 0; white-space: nowrap; }
+.signature-ink { display: inline; }
+
+.signature-typing.typing-complete .typing-caret { display: none; }

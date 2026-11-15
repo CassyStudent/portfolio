@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cassy Laurent’s portfolio: frontend development, UI/UX design, and digital creativity.">
+  <meta name="theme-color" content="#FBF4EE">
+  <title>Cassy Laurent — Portfolio</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .motion-loading .intro-layer, .motion-loading .intro-signature,
+      .motion-loading .about-decoration, .motion-loading .tool img,
+      .motion-loading .project-art, .motion-loading .contact-artwork,
+      .motion-loading .contact-links { visibility: hidden; }
+    }
+  </style>
+  <script>
+    if (window.matchMedia && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('motion-loading');
+    }
+    // main.js releases this after the opening and hero animations are prepared.
+    // The module's onerror handler below restores static artwork if loading fails.
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <nav class="section-nav" aria-label="Portfolio sections">
+    <button class="section-nav-toggle" type="button" aria-expanded="false" aria-controls="section-nav-links">Menu</button>
+    <div class="section-nav-links" id="section-nav-links">
+    <a href="#top" aria-current="location"><span class="section-nav-label">Intro</span></a>
+    <a href="#about"><span class="section-nav-label">About me</span></a>
+    <a href="#skills"><span class="section-nav-label">Skills</span></a>
+    <a href="#projects"><span class="section-nav-label">Projects</span></a>
+    <a href="#contact"><span class="section-nav-label">Contact</span></a>
+    </div>
+  </nav>
+  <main id="top">
+    <section class="intro" aria-labelledby="intro-title">
+      <h1 id="intro-title" class="visually-hidden">Portfolio by Cassy Laurent</h1>
+      <div class="intro-art" role="img" aria-label="Cassy Laurent standing in front of large pink portfolio lettering">
+        <img class="intro-layer intro-letters-back" src="./src/assets/intro/letters-back.svg" width="1462" height="870" alt="" aria-hidden="true">
+        <img class="intro-layer intro-portrait" src="./src/assets/intro/portrait.svg" width="1462" height="870" alt="" aria-hidden="true">
+        <img class="intro-layer intro-letters-front" src="./src/assets/intro/letters-front.svg" width="1462" height="870" alt="" aria-hidden="true">
+        <img class="intro-layer intro-arrow" src="./src/assets/intro/arrow.svg" width="1462" height="870" alt="" aria-hidden="true">
+      </div>
+      <p class="intro-signature handwritten" aria-hidden="true"><span class="signature-space">By Cassy Laurent</span><span class="signature-typing"><span class="signature-ink">By Cassy Laurent</span><span class="typing-caret"></span></span></p>
+      <a class="intro-next" href="#about" aria-label="Discover more about me"></a>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title" class="visually-hidden">About me</h2>
+      <img class="about-heading" src="./src/assets/about/heading.svg" width="466" height="208" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="about-decoration polish" src="./src/assets/about/nail-polish.svg" width="192" height="204" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="about-decoration headphones" src="./src/assets/about/headphones.svg" width="181" height="203" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="about-decoration weights" src="./src/assets/about/weights.svg" width="210" height="179" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="about-decoration boba" src="./src/assets/about/boba.svg" width="190" height="289" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="about-decoration cat" src="./src/assets/about/cat.svg" width="167" height="249" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <div class="notebook">
+        <img class="notebook-art" src="./src/assets/about/notebook.svg" width="932" height="932" alt="An open scrapbook with a taped photograph of Cassy on a boat" loading="lazy" decoding="async">
+        <div class="biography">
+          <h3 class="handwritten">Hi, I’m Cassy!</h3>
+          <p>I’m 20 years old and a third-year student at Thomas More University (Graduating July 2027).</p>
+          <p>I’m passionate about front-end development and UI/UX design. I love turning creative ideas into interactive websites and bringing designs to life through code.</p>
+          <p>I would describe myself as someone who’s curious, creative, and always willing to learn. I’m a bit of an introvert at first, but I enjoy working with others, sharing ideas, and helping whenever I can. I like figuring things out, finding solutions to challenges, and learning through experience. I enjoy having the freedom to explore my own ideas while also learning from the people around me.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider divider-pink" aria-hidden="true"></div>
+    <section id="skills" class="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title" class="visually-hidden">What’s in my skill cart?</h2>
+      <div class="skill-collage">
+        <img class="skill-heading" src="./src/assets/skills/heading.svg" width="518" height="256" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <img class="cart" src="./src/assets/skills/cart.svg" width="576" height="714" alt="A pink shopping cart surrounded by creative and development tools" loading="lazy" decoding="async">
+        <ul class="skill-icons" aria-label="Tools I work with">
+          <li class="tool github"><img src="./src/assets/skills/github.svg" width="128" height="128" alt="GitHub" loading="lazy" decoding="async"></li>
+          <li class="tool illustrator"><img src="./src/assets/skills/adobeillustrator.svg" width="94" height="94" alt="Adobe Illustrator" loading="lazy" decoding="async"></li>
+          <li class="tool sass"><img src="./src/assets/skills/sass.svg" width="124" height="124" alt="Sass" loading="lazy" decoding="async"></li>
+          <li class="tool figma"><img src="./src/assets/skills/figma.svg" width="117" height="114" alt="Figma" loading="lazy" decoding="async"></li>
+          <li class="tool vue"><img src="./src/assets/skills/vue.svg" width="104" height="100" alt="Vue.js" loading="lazy" decoding="async"></li>
+          <li class="tool vscode"><img src="./src/assets/skills/visualstudiocode.svg" width="111" height="107" alt="Visual Studio Code" loading="lazy" decoding="async"></li>
+          <li class="tool javascript"><img src="./src/assets/skills/javascript.svg" width="122" height="116" alt="JavaScript" loading="lazy" decoding="async"></li>
+          <li class="tool canva"><img src="./src/assets/skills/canva.svg" width="61" height="61" alt="Canva" loading="lazy" decoding="async"></li>
+          <li class="tool blender"><img src="./src/assets/skills/blender.svg" width="174" height="156" alt="Blender" loading="lazy" decoding="async"></li>
+          <li class="tool aftereffects"><img src="./src/assets/skills/aftereffects.svg" width="95" height="95" alt="Adobe After Effects" loading="lazy" decoding="async"></li>
+          <li class="tool dimensions"><img src="./src/assets/skills/dimensions.svg" width="117" height="116" alt="Adobe Dimension" loading="lazy" decoding="async"></li>
+          <li class="tool photoshop"><img src="./src/assets/skills/photoshop.svg" width="227" height="222" alt="Adobe Photoshop" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+      <div class="skills-copy">
+        <h3 class="handwritten">More than just tools</h3>
+        <p>My skills combine frontend development, UI/UX design, and digital creativity. I enjoy turning ideas into interactive websites, designing user-friendly interfaces, and bringing creative concepts to life. Through my projects, I’ve gained experience with HTML, CSS, JavaScript, Vue.js, Figma, and Adobe Creative Cloud. I also work with tools like GitHub and VS Code to develop and manage my projects.<br>I’m continuously learning, experimenting with new technologies, and expanding my skills with every project.</p>
+        <p>Alongside my technical and creative skills, I’m also trilingual. French is my native language, and I’m fluent in both Dutch and English, allowing me to communicate and collaborate in different environments.</p>
+      </div>
+    </section>
+    <div class="divider divider-thin" aria-hidden="true"></div>
+
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="visually-hidden">My projects</h2>
+      <picture><source media="(max-width: 700px)" srcset="./src/assets/projects/heading.svg"><img class="project-art" src="./src/assets/projects/heading-and-lines.svg" width="1366" height="596" alt="" aria-hidden="true" loading="lazy" decoding="async"></picture>
+      <ul class="project-list" aria-label="Portfolio projects">
+        <li><h3 class="handwritten"><a class="project-title" href="./projects/pandora-create.html">Pandora Create</a></h3></li>
+        <li><h3 class="handwritten"><a class="project-title" href="./projects/boba-planet.html">Boba Planet</a></h3></li>
+        <li><h3 class="handwritten"><a class="project-title" href="./projects/library-love.html">Library Love</a></h3></li>
+        <li><h3 class="handwritten"><a class="project-title" href="./projects/adiatelier.html">Adiatelier</a></h3></li>
+      </ul>
+    </section>
+
+    <div class="divider divider-yellow" aria-hidden="true"></div>
+    <footer id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="visually-hidden">Contact me — now, later or soon</h2>
+      <div class="contact-artwork">
+        <picture>
+        <source media="(max-width: 700px)" srcset="./src/assets/contact/heading-typed-mobile.svg">
+        <img class="contact-heading" src="./src/assets/contact/heading-typed.svg" width="609" height="281" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        </picture>
+        <span class="contact-typing handwritten" aria-hidden="true"><span class="contact-word">now</span><span class="typing-caret"></span></span>
+      </div>
+      <address class="contact-links">
+        <a href="https://www.linkedin.com/in/cassy-laurent-577a1a325/" target="_blank" rel="noopener noreferrer"><img class="contact-icon" src="./src/assets/contact/linkedin.svg" width="34" height="30" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></span></a>
+        <a href="mailto:Cassy.husky@gmail.com"><img class="contact-icon" src="./src/assets/contact/email.svg" width="34" height="25" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>Cassy.husky@gmail.com</span></a>
+        <a href="tel:+32470960839"><svg class="contact-icon" viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="none" stroke="var(--dark-pink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1Z"/></svg><span>0470 960 839</span></a>
+      </address>
+      <p class="footer-credit">Designed &amp; coded by <strong>Cassy Laurent</strong><span class="footer-credit-separator"> · </span><span class="footer-copyright">© 2026</span></p>
+    </footer>
+  </main>
+  <script type="module" src="./src/main.js" onerror="document.documentElement.classList.remove('motion-loading')"></script>
+</body>
+</html>

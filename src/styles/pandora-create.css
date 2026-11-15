@@ -1,0 +1,79 @@
+.pandora-page .case-intro h1 { font-size: clamp(52px, 6vw, 84px); }
+.pandora-concept-label { margin: 14px 0 0; font-size: 12px; }
+.pandora-stack { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 10px; margin: 0; padding: 38px 22px 14px; background: var(--white); box-shadow: 8px 9px 0 var(--light-pink); transform: rotate(1deg); }
+.pandora-mockup { min-width: 0; aspect-ratio: 484 / 978; overflow: clip; }
+.pandora-mockup img, .pandora-screen-gallery figure > a img { width: 100%; max-width: 100%; height: auto; margin: 0; border: 0; border-radius: 0; }
+.pandora-screen-gallery figure > a { display: block; aspect-ratio: 484 / 978; overflow: clip; }
+.pandora-stack-left { transform: translateY(12px) rotate(-4deg) scale(.96); }
+.pandora-stack-front { position: relative; z-index: 1; transform: translateY(-8px) scale(1.08); }
+.pandora-stack-right { transform: translateY(12px) rotate(4deg) scale(.96); }
+.pandora-stack figcaption { grid-column: 1 / -1; text-align: center; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.6; padding-top: 22px; }
+.pandora-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.pandora-tags span { padding: 4px 12px; background: var(--light-pink); border-radius: 18px; font-size: 12px; }
+.pandora-concept-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.pandora-concept-grid .case-note { padding: 26px; }
+.pandora-opportunity { display: grid; grid-template-columns: .7fr 1fr; align-items: center; gap: 25px; margin-top: 28px; padding: 24px 30px; border-left: 4px solid var(--yellow); background: var(--cream); }
+.pandora-opportunity .handwritten { font-size: 28px; line-height: 1.5; }
+.pandora-opportunity p { margin: 0; }
+.pandora-brand { padding-block: 75px; }
+.pandora-brand-intro { width: 100%; padding: 0 0 35px; }
+.pandora-wordmark { max-width: 880px; margin: 0 auto 28px; padding: 12px; background: var(--white); border: 1px solid var(--light-pink); }
+.pandora-wordmark img { width: 100%; height: auto; }
+.pandora-wordmark figcaption { text-align: center; padding: 14px 6px 4px; font-size: 13px; }
+.pandora-marks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 880px; margin: auto; }
+.pandora-marks figure { margin: 0; padding: 12px; background: var(--white); border: 1px solid var(--light-pink); }
+.pandora-marks img { width: 100%; height: auto; }
+.pandora-marks figcaption { padding-top: 12px; text-align: center; font-size: 13px; }
+.pandora-designs { padding-block: 75px; background: var(--white); }
+.pandora-screen-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.pandora-screen-gallery figure { margin: 0; padding: 22px 18px; border: 1px solid var(--light-pink); background: var(--cream); }
+.pandora-screen-gallery img { width: 100%; height: auto; border: 0; border-radius: 0; }
+.pandora-screen-gallery figcaption { padding-top: 32px; }
+.pandora-screen-gallery .handwritten { font-size: 29px; line-height: 1.5; }
+.pandora-screen-gallery figcaption p { margin: 8px 0 12px; font-size: 14px; }
+.pandora-screen-gallery figcaption > a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 13px; text-underline-offset: 4px; }
+.pandora-rewards { padding-block: 75px; }
+.pandora-reward-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; max-width: 760px; margin: auto; }
+.pandora-reward-gallery figure { margin: 0; padding: 12px 12px 16px; background: var(--white); border: 1px solid var(--light-pink); }
+.pandora-reward-gallery img { width: 100%; height: auto; }
+.pandora-reward-gallery figcaption { padding: 16px 8px 0; }
+.pandora-reward-gallery .handwritten { font-size: 28px; line-height: 1.5; }
+.pandora-reward-gallery p { margin: 8px 0 0; font-size: 14px; }
+.pandora-result .case-result-grid > img { transform: rotate(-1deg); }
+@media (max-width: 850px) {
+  .pandora-concept-grid { grid-template-columns: 1fr; gap: 18px; }
+  .pandora-concept-grid .case-note { padding: 26px; }
+  .pandora-screen-gallery { gap: 18px; }
+  .pandora-screen-gallery figure { padding: 14px 12px; }
+  .pandora-screen-gallery .handwritten { font-size: 24px; }
+  .pandora-opportunity { grid-template-columns: 1fr; gap: 14px; }
+}
+@media (max-width: 600px) {
+  .pandora-page .case-intro h1 { font-size: 64px; }
+  .pandora-stack { margin: 0 5px; padding: 30px 14px 12px; gap: 8px; }
+  .pandora-stack figcaption { font-size: 24px; }
+  .pandora-brand, .pandora-designs, .pandora-rewards { padding-block: 48px; }
+  .pandora-brand-intro { padding-block: 0 20px; }
+  .pandora-wordmark { padding: 8px; margin-bottom: 18px; }
+  .pandora-marks { gap: 10px; }
+  .pandora-marks figure { padding: 6px; }
+  .pandora-marks figcaption { font-size: 10px; padding-top: 6px; }
+  .pandora-screen-gallery { grid-template-columns: 1fr; gap: 24px; }
+  .pandora-screen-gallery figure { padding: 24px; }
+  .pandora-screen-gallery figure > a { max-width: 310px; margin-inline: auto; }
+  .pandora-screen-gallery .handwritten { font-size: 30px; }
+  .pandora-reward-gallery { grid-template-columns: 1fr; gap: 24px; max-width: 380px; }
+  .pandora-opportunity { padding: 22px; }
+}
+
+.pandora-stack .case-tape { top: -21px; left: calc(50% - 70px); width: 140px; height: 54px; background: url("../../public/project-media/pandora-create/tape-clean.svg") center / contain no-repeat; opacity: 1; clip-path: none; mix-blend-mode: normal; z-index: 2; }
+
+.pandora-logo-motion { margin-top: 72px; }
+.pandora-video-paper { position: relative; max-width: 880px; margin: 0 auto; padding: 18px 14px 12px; background: var(--white); border: 1px solid var(--light-pink); box-shadow: 5px 6px 0 var(--light-pink); }
+.pandora-video-paper video { display: block; width: 100%; height: auto; aspect-ratio: 1208 / 678; object-fit: contain; background: var(--white); }
+.pandora-video-paper figcaption { padding: 16px 6px 4px; text-align: center; font-size: 14px; }
+.pandora-logo-motion { scroll-margin-top: 110px; }
+@media (max-width: 600px) {
+  .pandora-logo-motion { margin-top: 48px; scroll-margin-top: 120px; }
+  .pandora-video-paper { padding: 12px 8px 8px; }
+}

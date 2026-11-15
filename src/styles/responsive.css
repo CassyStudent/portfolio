@@ -1,0 +1,72 @@
+@media (max-width: 900px) and (min-width: 701px) {
+  .about { aspect-ratio: 1366 / 1350; }
+  .notebook { top: 12%; width: 90%; left: 5%; }
+  .headphones { width: 8.5%; left: 0; }
+  .boba { width: 8.5%; right: 0; }
+  .cat { width: 8.5%; right: 0; bottom: 4%; }
+  .weights { width: 11.05%; bottom: 4%; }
+  .contact { min-height: 240px; }
+}
+@media (max-width: 700px) {
+  /* End the mobile intro at the bottom of the supplied portrait artwork. */
+  .intro { aspect-ratio: 1462 / 1000.5; }
+  .intro-art { width: 115%; max-width: none; left: -9%; top: 0; }
+  .intro-signature { top: 72%; left: 6%; font-size: clamp(20px, 5vw, 32px); }
+  .intro-next { top: 14.6%; right: 3%; font-size: 40px; }
+  .about { aspect-ratio: auto; min-height: 0; padding: clamp(225px, 52vw, 310px) 22px clamp(170px, 25vw, 190px); }
+  .about-heading { width: 55.8%; top: 2px; left: -2%; }
+  .polish { width: min(17%, 76.5px); top: 32px; left: auto; right: 9%; }
+  .headphones { width: clamp(47.6px, 15.3vw, 81.6px); top: 110px; left: 5%; z-index: 1; }
+  .boba { width: clamp(47.6px, 15.3vw, 81.6px); top: 110px; right: 6%; z-index: 1; }
+  .weights { width: clamp(64.6px, 19.55vw, 105.4px); bottom: 25px; left: 5%; }
+  .cat { width: clamp(47.6px, 14.45vw, 76.5px); bottom: 24px; right: 6%; }
+  .notebook { position: relative; width: 100%; left: auto; top: auto; bottom: auto; aspect-ratio: auto; display: flex; flex-direction: column; align-items: center; }
+  .notebook-art { display: none; }
+  .biography { position: static; width: 100%; margin-top: 0; padding: 24px 8px 0; font-size: 14px; line-height: 1.55; }
+  .biography h3 { font-size: 20px; margin-bottom: 22px; }
+  .biography p { margin-bottom: 16px; }
+  .divider-pink { height: 42px; }
+  .divider-thin { height: 18px; }
+  .divider-yellow { height: 28px; }
+  .projects { aspect-ratio: auto; padding-top: 100px; padding-bottom: 30px; }
+  .project-art { top: 12px; right: 12px; width: 75%; height: 85px; object-fit: contain; object-position: right; }
+  .project-list { position: relative; top: auto; }
+  .project-list li { height: auto; min-height: 80px; padding: 0 24px; align-items: flex-end; border-bottom: 1px solid var(--yellow); }
+  /* Put the Breathing baseline on the bottom rule, retaining its descenders. */
+  .project-list h3 { font-size: 32px; line-height: 1; transform: translateY(0.022em); }
+  .skill-collage { aspect-ratio: 1; }
+  .skill-heading { width: 49%; right: 2%; top: 3%; }
+  .cart { width: 46%; top: 24%; left: 0; }
+  .github { width: 12%; top: 8%; left: 31%; }
+  .illustrator { width: 10%; top: 26%; left: 37%; }
+  .sass { width: 12%; top: 40%; left: 56%; }
+  .figma { width: 11%; top: 43%; left: 40%; }
+  .vue { width: 11%; top: 57%; left: 55%; }
+  .vscode { width: 12%; top: 70%; left: 43%; }
+  .javascript { width: 12%; top: 69%; left: 68%; }
+  .canva { width: 8%; top: 86%; left: 56%; }
+  .blender { width: 18%; top: 82%; left: 66%; }
+  .aftereffects { width: 11%; top: 65%; left: 84%; }
+  .dimensions { width: 12%; top: 87%; left: 86%; }
+  .skills-copy { padding: 20px 24px 26px; font-size: 14px; line-height: 1.55; }
+  .skills-copy h3 { font-size: 32px; line-height: 1.6; margin-bottom: 24px; }
+  .skills-copy p { margin-bottom: 18px; }
+  .contact { min-height: 0; padding: 30px 24px 40px; grid-template-columns: 1fr; gap: 20px; }
+  .contact-artwork { width: min(100%, 390px); }
+  .contact-heading { width: 100%; }
+  .contact-links { font-size: 14px; gap: 12px; }
+}
+
+/* Keep the notebook text readable on small laptops without changing wide desktop art. */
+@media (min-width: 901px) and (max-width: 1365px) {
+  .about { aspect-ratio: auto; height: 930px; }
+  .notebook { width: min(90%, 840px); left: 50%; transform: translateX(-50%); }
+  .about-decoration { z-index: 1; }
+}
+
+/* Lift only the desktop ink, keeping the notebook artwork in place. */
+@media (min-width: 901px) {
+  .biography { top: calc(24% + .2cqw - 4px); }
+}
+
+@media (max-width: 700px) { .photoshop { width: 11%; top: 48%; left: 81%; } }
