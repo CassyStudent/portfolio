@@ -11,7 +11,7 @@
     "preview": "vite preview --host 127.0.0.1",
     "check": "node scripts/check-project.mjs",
     "prebuild": "npm run check",
-    "test": "node --test scripts/animation-geometry.test.mjs scripts/contact-typing.test.mjs scripts/sparkle-trail.test.mjs scripts/page-experience.test.mjs scripts/opening-handoff.test.mjs"
+    "test": "node --test scripts/animation-geometry.test.mjs scripts/contact-typing.test.mjs scripts/sparkle-trail.test.mjs scripts/page-experience.test.mjs scripts/opening-handoff.test.mjs scripts/project-return.test.mjs"
   },
   "engines": {
     "node": ">=22.12.0"

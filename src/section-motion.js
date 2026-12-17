@@ -97,7 +97,7 @@ export function initializeSectionMotion() {
     const atBottom = scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
     const active = groups[activeSectionIndex(groups.map(group => layoutBox(group)), innerHeight, atBottom)];
     // Read layout before changing playback, so moving stickers cannot gate themselves.
-    const eligibility = bindings.map(binding => !blocked && binding.members[0].group === active && inView(binding.target) && binding.gate());
+    const eligibility = bindings.map(binding => !blocked && (!binding.requireActiveSection || binding.members[0].group === active) && inView(binding.target) && binding.gate());
     bindings.forEach((binding, index) => binding.members.forEach(record => {
       const action = motionAction(record.state, eligibility[index]);
       if (action === 'start') play(record);
@@ -114,10 +114,10 @@ export function initializeSectionMotion() {
   function schedulePlayback() {
     if (!disposed && !playbackFrame) playbackFrame = requestAnimationFrame(updatePlayback);
   }
-  function observeOnce(members, target, gate = () => true) {
+  function observeOnce(members, target, gate = () => true, { requireActiveSection = true } = {}) {
     members = members.filter(Boolean);
     if (!target || !members.length) return;
-    bindings.push({ members, target, gate });
+    bindings.push({ members, target, gate, requireActiveSection });
   }
 
   const layers = [...document.querySelectorAll('.intro-layer')];
@@ -150,7 +150,9 @@ export function initializeSectionMotion() {
   const projectArt = document.querySelector('.project-art');
   const projectRecord = create(projectArt, projects, () => revealFrames(layoutBox(projectArt), .012, 1),
     { duration: 650, easing: 'ease-out' }, 'projects-heading');
-  observeOnce([projectRecord], projectArt);
+  // A Projects return link can reach max scroll on tall screens. Contact then
+  // owns the navigation highlight, but the visible project artwork must still play.
+  observeOnce([projectRecord], projectArt, () => inView(projects), { requireActiveSection: false });
   const contactRecords = ['.contact-artwork', '.contact-links'].map((selector, index) => {
     const element = document.querySelector(selector);
     return create(element, contact, () => revealFrames(layoutBox(element), .025, 1),
@@ -169,6 +171,7 @@ export function initializeSectionMotion() {
     schedulePlayback();
   }
   window.addEventListener('scroll', schedulePlayback, { passive: true });
+  window.addEventListener('pageshow', schedulePlayback);
   document.addEventListener('visibilitychange', visibilityChanged);
   schedulePlayback();
 
@@ -193,6 +196,7 @@ export function initializeSectionMotion() {
     disposed = true;
     unsubscribeNavigation();
     window.removeEventListener('scroll', schedulePlayback);
+    window.removeEventListener('pageshow', schedulePlayback);
     document.removeEventListener('visibilitychange', visibilityChanged);
     sizeObserver?.disconnect();
     window.removeEventListener('resize', scheduleResize);
